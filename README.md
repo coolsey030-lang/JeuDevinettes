@@ -84,4 +84,4 @@ Nombre d'essais utilises : 3
 
 ## Auteur
 
-Projet réalisé par **[Votre Nom]** – L3 Informatique, PIGIER Côte d'Ivoire.
+Projet réalisé par Coulibaly Seydou – L3 Informatique, PIGIER Côte d'Ivoire.
