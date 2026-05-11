@@ -1,0 +1,13 @@
+# Fichiers compilés
+*.class
+out/
+target/
+
+# Fichiers IntelliJ générés automatiquement
+.idea/workspace.xml
+.idea/usage.statistics.xml
+.idea/shelf/
+
+# Fichiers système
+.DS_Store
+Thumbs.db
